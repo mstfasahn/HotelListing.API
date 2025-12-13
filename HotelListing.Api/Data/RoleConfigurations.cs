@@ -29,6 +29,12 @@ namespace HotelListing.Api.Data
                     Id = "789ed43c-2b2b-4874-8f75-604c36363882",
                     Name = "Guest",
                     NormalizedName = "GUEST"
+                },                
+                new IdentityRole
+                {
+                    Id = "1e7f5e32-57a7-4677-a655-a2ef1f5c9e3e",
+                    Name = "HotelAdmin",
+                    NormalizedName = "HOTELADMIN"
                 }
             );
         }

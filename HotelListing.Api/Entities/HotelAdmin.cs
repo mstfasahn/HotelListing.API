@@ -1,0 +1,13 @@
+namespace HotelListing.Api.Entities
+{
+    public class HotelAdmin
+    {
+        public int Id { get; set; }
+
+        public required string UserId { get; set; }
+        public required int HotelId { get; set; }
+
+        public ApplicationUser? User { get; set; }
+        public Hotel? Hotel { get; set; }
+    }
+}
